@@ -11,7 +11,7 @@ services:
     networks:
       - mynetwork
   kafka1:
-    image: 'bitnami/kafka:3.4.0'
+    image: 'soldevelo/kafka:3.4.1'
     environment:
       - KAFKA_BROKER_ID=1
       - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092
@@ -24,7 +24,7 @@ services:
     depends_on:
       - zookeeper
   kafka2:
-    image: 'bitnami/kafka:3.4.0'
+    image: 'soldevelo/kafka:3.4.1'
     environment:
       - KAFKA_BROKER_ID=2
       - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092
@@ -37,7 +37,7 @@ services:
     depends_on:
       - zookeeper
   kafka3:
-    image: 'bitnami/kafka:3.4.0'
+    image: 'soldevelo/kafka:3.4.1'
     environment:
       - KAFKA_BROKER_ID=3
       - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092
